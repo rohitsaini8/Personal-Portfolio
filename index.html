@@ -1,0 +1,218 @@
+
+<!--
+Project Name: Personal Portfolio Website
+Section: Web Dev I Lab Assignment 1
+Page Name: Home Page
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohit | Personal Portfolio</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a href="#main-content">Skip to main content</a>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Rohit</h1>
+        <p>B.Tech CSE Student | AI & Machine Learning</p>
+
+        <!-- Navigation Bar -->
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Technical Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section id="hero">
+            <h2>Welcome to My Portfolio</h2>
+
+            <p>
+                Hello! I am Rohit, a Computer Science and Engineering
+                student interested in programming, web development
+                and Artificial Intelligence.
+            </p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img
+                src="images/profile.jpg"
+                alt="Profile picture of Rohit"
+                width="180"
+                height="180"
+            >
+
+            <p>
+                I am pursuing B.Tech in Computer Science and Engineering
+                with a specialization in Artificial Intelligence and
+                Machine Learning at K.R. Mangalam University.
+            </p>
+
+            <p>
+                I enjoy learning programming, developing websites
+                and exploring new technologies. My goal is to improve
+                my technical skills by building practical projects.
+            </p>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <ul>
+                <li>
+                    <article>
+                        <h3>VELORA – Fashion Store Website</h3>
+                        <p>
+                            A responsive fashion e-commerce website
+                            created using HTML5 and CSS3.
+                        </p>
+                    </article>
+                </li>
+
+                <li>
+                    <article>
+                        <h3>NEXUS – Personal Portfolio</h3>
+                        <p>
+                            A personal portfolio website demonstrating
+                            responsive layouts and advanced CSS concepts.
+                        </p>
+                    </article>
+                </li>
+
+                <li>
+                    <article>
+                        <h3>Prompt Quizzer</h3>
+                        <p>
+                            A JavaScript quiz game that uses questions,
+                            user input and score tracking.
+                        </p>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <table border="1">
+                <caption>My Technical Skills and Learning Levels</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Skill</th>
+                        <th scope="col">Learning Level</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Beginner</td>
+                    </tr>
+
+                    <tr>
+                        <td>CSS</td>
+                        <td>Beginner</td>
+                    </tr>
+
+                    <tr>
+                        <td>Python</td>
+                        <td>Beginner</td>
+                    </tr>
+
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Learning</td>
+                    </tr>
+
+                    <tr>
+                        <td>Git & GitHub</td>
+                        <td>Learning</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <p>Have a question or want to connect? Send me a message.</p>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="name">Your Name:</label><br>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="email">Your Email:</label><br>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="message">Your Message:</label><br>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        cols="30"
+                        placeholder="Write your message here"
+                        required
+                    ></textarea>
+                </p>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Rohit. All Rights Reserved.</p>
+        <p>Personal Portfolio Website | Web Dev I Lab Assignment 1</p>
+    </footer>
+
+</body>
+</html>
